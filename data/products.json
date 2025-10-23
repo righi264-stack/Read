@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name_ar": "تيشرت قطن",
+    "name_en": "Cotton T-Shirt",
+    "price": 150,
+    "image": "/products/tshirt.jpg",
+    "description_ar": "تيشرت قطن مريح",
+    "description_en": "Comfortable cotton t-shirt"
+  },
+  {
+    "id": 2,
+    "name_ar": "جينز",
+    "name_en": "Jeans",
+    "price": 300,
+    "image": "/products/jeans.jpg",
+    "description_ar": "جينز دنيم",
+    "description_en": "Stylish denim jeans"
+  },
+  {
+    "id": 3,
+    "name_ar": "جاكيت",
+    "name_en": "Jacket",
+    "price": 450,
+    "image": "/products/jacket.jpg",
+    "description_ar": "جاكيت شتوي دافئ",
+    "description_en": "Warm winter jacket"
+  }
+]
